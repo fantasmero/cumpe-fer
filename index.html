@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumpleaños 🎉</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- 🎈 Globos decorativos -->
+    <div class="balloons">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <div class="card">
+        <h1>🎂 ¡Feliz Cumpleaños Fer! 🎉</h1>
+
+        <!-- 📸 IMAGEN PRINCIPAL -->
+        <!-- Aquí puedes poner una foto de la persona -->
+        <img src="imagen1.jpeg" alt="Foto cumpleaños" class="main-img">
+
+        <p>Hoy celebramos tu vida 🎊</p>
+        <p>Que este nuevo año esté lleno de éxitos, alegría y momentos inolvidables.</p>
+
+        <button onclick="mostrarMensaje()">Haz clic 🎁</button>
+
+        <p id="mensaje"></p>
+
+        <!-- 📸 GALERÍA DE IMÁGENES -->
+        <!-- Puedes agregar más fotos aquí -->
+        <div class="gallery">
+    <img src="imagen2.jpeg" onclick="abrirImagen(this)">
+    <img src="imagen3.jpeg" onclick="abrirImagen(this)">
+    <img src="imagen4.jpeg" onclick="abrirImagen(this)">
+</div>
+    </div>
+
+    <!-- 🎊 Confeti -->
+    <div class="confetti"></div>
+
+    <script>
+        function mostrarMensaje() {
+            document.getElementById("mensaje").innerText =
+                "🎉 ¡Que todos tus deseos se hagan realidad!";
+        }
+    </script>
+
+    <script>
+function abrirImagen(img) {
+    const modal = document.getElementById("modal");
+    const imagenGrande = document.getElementById("imagenGrande");
+
+    imagenGrande.src = img.src;
+    modal.style.display = "flex";
+}
+
+function cerrarImagen() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+    <!-- 🖼️ Modal para imagen grande -->
+<div id="modal" class="modal" onclick="cerrarImagen()">
+    <img id="imagenGrande" class="modal-img">
+</div>
+
+</body>
+</html>
